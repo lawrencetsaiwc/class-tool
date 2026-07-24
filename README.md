@@ -1,5 +1,5 @@
 # class-tool
-Useful tools for classroom management
+Useful tools for classroom management in C programming and data structures.
 
 ## Classrom Management
 ### Tool: classBuild.sh
